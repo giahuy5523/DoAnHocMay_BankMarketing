@@ -1,0 +1,3 @@
+﻿feature,unique_train,unique_validation,constant_on_validation
+emp.var.rate,5,1,True
+nr.employed,5,1,True
