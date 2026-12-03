@@ -1,0 +1,7 @@
+﻿model,checked_samples,reload_matches
+Huy_LR_initial,6178,True
+Huy_LR_tuned,6178,True
+Huy_LR_balanced,6178,True
+Huy_LR_PCA95,6178,True
+Huy_SVM_initial,6178,True
+Huy_SVM_tuned,6178,True

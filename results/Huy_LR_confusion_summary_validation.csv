@@ -1,0 +1,4 @@
+﻿variant,TN,FP,FN,TP
+LR None | threshold 0.5,5520,0,658,0
+LR balanced | threshold 0.5,373,5147,12,646
+LR None | threshold 0.1531,4702,818,412,246
