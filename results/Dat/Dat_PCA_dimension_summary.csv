@@ -1,0 +1,4 @@
+target_variance,n_components
+0.9,18
+0.95,23
+0.99,32

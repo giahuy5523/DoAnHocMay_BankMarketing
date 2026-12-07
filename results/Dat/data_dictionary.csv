@@ -1,0 +1,22 @@
+﻿column,description,type
+age,Tuổi khách hàng,numeric
+job,Nghề nghiệp,categorical
+marital,Tình trạng hôn nhân,categorical
+education,Trình độ học vấn,categorical
+default,Tình trạng tín dụng mặc định,categorical
+housing,Có khoản vay mua nhà hay không,categorical
+loan,Có khoản vay cá nhân hay không,categorical
+contact,Phương thức liên hệ,categorical
+month,Tháng liên hệ gần nhất,categorical
+day_of_week,Ngày trong tuần liên hệ,categorical
+campaign,Số lần liên hệ trong chiến dịch hiện tại,numeric
+pdays,Số ngày từ lần liên hệ trước; 999 biểu thị chưa từng được liên hệ,numeric_special
+previous,Số lần liên hệ trước chiến dịch hiện tại,numeric
+poutcome,Kết quả chiến dịch tiếp thị trước,categorical
+emp.var.rate,Tỷ lệ biến động việc làm,numeric
+cons.price.idx,Chỉ số giá tiêu dùng,numeric
+cons.conf.idx,Chỉ số niềm tin người tiêu dùng,numeric
+euribor3m,Lãi suất Euribor 3 tháng (kiểm tra tên cột thực tế),numeric
+nr.employed,Số lượng lao động,numeric
+duration,Thời lượng cuộc gọi; loại khỏi mô hình chính,excluded
+y,Khách hàng đăng ký tiền gửi có kỳ hạn: yes/no,target

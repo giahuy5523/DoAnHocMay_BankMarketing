@@ -1,0 +1,4 @@
+split,rows,start_row,end_row
+train,28831,0,28830
+validation,6178,28831,35008
+test,6179,35009,41187
