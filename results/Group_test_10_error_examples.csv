@@ -1,0 +1,11 @@
+﻿row_id,y_true,score,y_pred,threshold,error_type,distance_to_threshold,age,job,marital,education,default,housing,loan,contact,month,day_of_week,campaign,pdays,previous,poutcome,emp.var.rate,cons.price.idx,cons.conf.idx,euribor3m,nr.employed
+41053,0,0.8897834354236,1,0.12835330288319205,FP,0.761430132540408,23,student,single,high.school,no,no,no,cellular,oct,wed,1,3,1,success,-1.1,94.601,-49.5,1.043,4963.6
+40857,0,0.8593768765850813,1,0.12835330288319205,FP,0.7310235737018893,30,technician,unknown,university.degree,no,no,no,cellular,oct,fri,2,16,1,success,-1.1,94.601,-49.5,0.942,4963.6
+41012,0,0.8324125811531442,1,0.12835330288319205,FP,0.7040592782699522,65,retired,married,high.school,no,yes,no,cellular,oct,thu,5,3,1,success,-1.1,94.601,-49.5,1.025,4963.6
+40885,0,0.8086664187795134,1,0.12835330288319205,FP,0.6803131158963214,28,admin.,single,university.degree,no,no,no,cellular,oct,thu,1,17,1,success,-1.1,94.601,-49.5,0.965,4963.6
+40930,0,0.8030728996094068,1,0.12835330288319205,FP,0.6747195967262147,22,student,single,university.degree,no,yes,no,cellular,oct,tue,1,999,0,nonexistent,-1.1,94.601,-49.5,0.982,4963.6
+39666,1,0.004856255446915117,0,0.12835330288319205,FN,0.12349704743627693,60,management,married,unknown,no,yes,no,cellular,may,thu,3,3,5,success,-1.8,93.876,-40.0,0.683,5008.7
+39605,1,0.005425268112281738,0,0.12835330288319205,FN,0.12292803477091031,52,admin.,married,university.degree,no,yes,yes,cellular,may,thu,1,3,5,success,-1.8,93.876,-40.0,0.677,5008.7
+41153,1,0.006633027674181441,0,0.12835330288319205,FN,0.1217202752090106,67,housemaid,divorced,professional.course,no,yes,no,cellular,nov,mon,2,5,5,success,-1.1,94.767,-50.8,1.039,4963.6
+40709,1,0.00838905301142856,0,0.12835330288319205,FN,0.11996424987176349,57,admin.,divorced,high.school,no,no,no,cellular,sep,tue,1,3,5,success,-1.1,94.199,-37.5,0.877,4963.6
+40421,1,0.008673989453885096,0,0.12835330288319205,FN,0.11967931342930696,77,management,married,unknown,no,yes,no,cellular,aug,fri,1,3,6,success,-1.7,94.027,-38.3,0.905,4991.6
