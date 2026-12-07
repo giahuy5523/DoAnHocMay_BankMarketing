@@ -1,0 +1,6 @@
+﻿pipeline,file,score_method,max_abs_score_difference,predictions_match
+KNN_pca95,/content/models/Dat/KNN_pca95.joblib,predict_proba,0.0,True
+KNN_scaled,/content/models/Dat/KNN_scaled.joblib,predict_proba,0.0,True
+KNN_pca99,/content/models/Dat/KNN_pca99.joblib,predict_proba,0.0,True
+GaussianNB_scaled_onehot,/content/models/Dat/GaussianNB_scaled_onehot.joblib,predict_proba,0.0,True
+KNN_unscaled,/content/models/Dat/KNN_unscaled.joblib,predict_proba,0.0,True
