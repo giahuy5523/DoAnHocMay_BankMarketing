@@ -24,6 +24,53 @@ TEST_RESULTS_PATH = BASE_DIR / "results" / "Group_final_test_results.csv"
 # Ngưỡng đã chốt của nhóm. Không thay đổi.
 THRESHOLD = 0.12835330288319205
 
+# Phiên bản scikit-learn đã dùng để lưu và kiểm thử mô hình.
+REQUIRED_SKLEARN_VERSION = "1.6.1"
+
+# Tên hiển thị tiếng Việt cho 19 trường nhập liệu.
+# Chỉ đổi nhãn trên giao diện; tên cột và giá trị đưa vào pipeline giữ nguyên.
+LABELS = {
+    "age": ("Tuổi", "Tuổi của khách hàng."),
+    "job": ("Nghề nghiệp", "Loại công việc của khách hàng."),
+    "marital": ("Tình trạng hôn nhân", "divorced bao gồm cả ly hôn và góa."),
+    "education": ("Trình độ học vấn", "Trình độ học vấn cao nhất."),
+    "default": ("Có nợ xấu (vỡ nợ tín dụng)", "Khách hàng có khoản tín dụng bị vỡ nợ hay không."),
+    "housing": ("Có vay mua nhà", "Khách hàng có khoản vay mua nhà hay không."),
+    "loan": ("Có vay cá nhân", "Khách hàng có khoản vay cá nhân hay không."),
+    "contact": ("Hình thức liên lạc", "Loại điện thoại dùng để liên lạc."),
+    "month": ("Tháng liên hệ gần nhất", "Tháng của lần liên hệ gần nhất."),
+    "day_of_week": ("Thứ liên hệ gần nhất", "Ngày trong tuần của lần liên hệ gần nhất."),
+    "campaign": ("Số lần liên hệ trong chiến dịch này", "Tính cả lần liên hệ gần nhất."),
+    "pdays": ("Số ngày từ lần liên hệ chiến dịch trước", "999 nghĩa là chưa từng được liên hệ trước đó."),
+    "previous": ("Số lần liên hệ trước chiến dịch này", "Số lần liên hệ khách hàng trước chiến dịch hiện tại."),
+    "poutcome": ("Kết quả chiến dịch trước", "Kết quả của chiến dịch marketing trước."),
+    "emp.var.rate": ("Tỷ lệ biến động việc làm", "Chỉ số theo quý."),
+    "cons.price.idx": ("Chỉ số giá tiêu dùng (CPI)", "Chỉ số theo tháng."),
+    "cons.conf.idx": ("Chỉ số niềm tin người tiêu dùng", "Chỉ số theo tháng."),
+    "euribor3m": ("Lãi suất Euribor 3 tháng", "Chỉ số theo ngày."),
+    "nr.employed": ("Số người có việc làm (nghìn người)", "Chỉ số theo quý."),
+}
+
+# Nghĩa tiếng Việt của giá trị phân loại. Giá trị đưa vào pipeline vẫn là giá trị gốc.
+VALUE_LABELS = {
+    "job": {"admin.": "Hành chính", "blue-collar": "Lao động phổ thông", "entrepreneur": "Chủ doanh nghiệp",
+            "housemaid": "Giúp việc", "management": "Quản lý", "retired": "Nghỉ hưu",
+            "self-employed": "Tự kinh doanh", "services": "Dịch vụ", "student": "Sinh viên",
+            "technician": "Kỹ thuật viên", "unemployed": "Thất nghiệp", "unknown": "Không rõ"},
+    "marital": {"divorced": "Ly hôn/Góa", "married": "Đã kết hôn", "single": "Độc thân", "unknown": "Không rõ"},
+    "education": {"basic.4y": "Tiểu học (4 năm)", "basic.6y": "Tiểu học (6 năm)", "basic.9y": "THCS (9 năm)",
+                  "high.school": "THPT", "illiterate": "Mù chữ", "professional.course": "Trung cấp nghề",
+                  "university.degree": "Đại học", "unknown": "Không rõ"},
+    "default": {"no": "Không", "yes": "Có", "unknown": "Không rõ"},
+    "housing": {"no": "Không", "yes": "Có", "unknown": "Không rõ"},
+    "loan": {"no": "Không", "yes": "Có", "unknown": "Không rõ"},
+    "contact": {"cellular": "Di động", "telephone": "Điện thoại bàn"},
+    "month": {"mar": "Tháng 3", "apr": "Tháng 4", "may": "Tháng 5", "jun": "Tháng 6", "jul": "Tháng 7",
+              "aug": "Tháng 8", "sep": "Tháng 9", "oct": "Tháng 10", "nov": "Tháng 11", "dec": "Tháng 12"},
+    "day_of_week": {"mon": "Thứ Hai", "tue": "Thứ Ba", "wed": "Thứ Tư", "thu": "Thứ Năm", "fri": "Thứ Sáu"},
+    "poutcome": {"failure": "Thất bại", "nonexistent": "Chưa từng tham gia", "success": "Thành công"},
+}
+
 # Metadata chỉ có tên cột, nên kiểu dữ liệu và khoảng giá trị lấy từ đây
 # (bộ UCI bank-additional-full, đã bỏ duration).
 # Với biến phân loại, danh sách giá trị hợp lệ ưu tiên lấy từ encoder trong pipeline.
@@ -50,6 +97,15 @@ SCHEMA = {
 }
 
 
+TEST_EVALUATED_NOTE = (
+    "**Về `test_evaluated: false`:** đây là trạng thái được ghi tại thời điểm khóa mô hình "
+    "(`status: locked_before_test`), tức là mô hình, ngưỡng và metadata đã được chốt **trước khi** "
+    "đánh giá trên tập test. Việc đánh giá test được thực hiện sau đó và kết quả nằm ở tab "
+    "\"Kết quả thực nghiệm (test)\". File JSON gốc được giữ nguyên để đảm bảo tính toàn vẹn, "
+    "nên giá trị này không được cập nhật."
+)
+
+
 @st.cache_resource
 def load_model():
     return joblib.load(MODEL_PATH)
@@ -61,7 +117,6 @@ def load_info():
         return json.load(f)
 
 
-@st.cache_data
 def file_sha256(path):
     h = hashlib.sha256()
     with open(path, "rb") as f:
@@ -109,16 +164,30 @@ def get_spec(name, learned):
     return spec
 
 
+def field_label(name):
+    """Nhãn hiển thị: tên tiếng Việt kèm tên cột gốc."""
+    vi = LABELS.get(name, (name, ""))[0]
+    return f"{vi} ({name})"
+
+
+def field_help(name):
+    return LABELS.get(name, (name, ""))[1] or None
+
+
 def render_input(name, spec):
     t = spec.get("type")
+    label, help_text = field_label(name), field_help(name)
     if t == "cat" and spec.get("options"):
-        return st.selectbox(name, spec["options"], key=f"in_{name}")
+        names = VALUE_LABELS.get(name, {})
+        # format_func chỉ đổi chữ hiển thị; giá trị trả về vẫn là giá trị gốc.
+        return st.selectbox(label, spec["options"], key=f"in_{name}", help=help_text,
+                            format_func=lambda v: f"{names[v]} ({v})" if v in names else v)
     if t == "int":
         lo, hi = int(spec["min"]), int(spec["max"])
-        return int(st.number_input(name, min_value=lo, max_value=hi, value=int(spec["default"]), step=1, key=f"in_{name}"))
+        return int(st.number_input(label, min_value=lo, max_value=hi, value=int(spec["default"]), step=1, key=f"in_{name}", help=help_text))
     if t == "float":
         lo, hi = float(spec["min"]), float(spec["max"])
-        return float(st.number_input(name, min_value=lo, max_value=hi, value=float(spec["default"]), step=0.01, format="%.3f", key=f"in_{name}"))
+        return float(st.number_input(label, min_value=lo, max_value=hi, value=float(spec["default"]), step=0.01, format="%.3f", key=f"in_{name}", help=help_text))
     st.error(f"Chưa có thông tin kiểu dữ liệu cho đặc trưng '{name}'.")
     st.stop()
 
@@ -139,8 +208,31 @@ def main():
         st.error("Không tìm thấy file:\n\n" + "\n\n".join(f"`{p}`" for p in missing))
         st.stop()
 
-    pipeline = load_model()
     info = load_info()
+
+    # Kiểm tra môi trường và tính toàn vẹn TRƯỚC khi load mô hình.
+    # Không đạt thì dừng ứng dụng, không cho dự đoán.
+    if sklearn.__version__ != REQUIRED_SKLEARN_VERSION:
+        st.error(
+            f"Phiên bản scikit-learn không hợp lệ: đang chạy **{sklearn.__version__}**, "
+            f"yêu cầu **{REQUIRED_SKLEARN_VERSION}**. Ứng dụng đã dừng và không load mô hình.\n\n"
+            "Cài lại đúng phiên bản bằng lệnh: `pip install -r requirements.txt`"
+        )
+        st.stop()
+    expected_sha = info.get("model_sha256")
+    if not expected_sha:
+        st.error("Metadata không có `model_sha256`, không thể xác minh file mô hình. Ứng dụng đã dừng và không load mô hình.")
+        st.stop()
+    actual_sha = file_sha256(MODEL_PATH)
+    if actual_sha != expected_sha:
+        st.error(
+            "SHA-256 của file mô hình không khớp metadata. File có thể đã bị thay đổi hoặc hỏng. "
+            "Ứng dụng đã dừng và không load mô hình.\n\n"
+            f"- Kỳ vọng: `{expected_sha}`\n- Thực tế: `{actual_sha}`"
+        )
+        st.stop()
+
+    pipeline = load_model()
     columns = info["input_columns"]
     positive_label = info.get("positive_label", 1)
 
@@ -152,10 +244,6 @@ def main():
         st.warning(f"Metadata có {len(columns)} đặc trưng (kỳ vọng 19).")
     if abs(float(info.get("threshold", THRESHOLD)) - THRESHOLD) > 1e-12:
         st.warning(f"Ngưỡng trong metadata ({info.get('threshold')}) khác ngưỡng đã chốt ({THRESHOLD}). App dùng ngưỡng đã chốt.")
-    if info.get("scikit_learn_version") and info["scikit_learn_version"] != sklearn.__version__:
-        st.warning(f"scikit-learn đang chạy là {sklearn.__version__}, mô hình được lưu bằng {info['scikit_learn_version']}. Kết quả có thể sai hoặc lỗi.")
-    if info.get("model_sha256") and file_sha256(MODEL_PATH) != info["model_sha256"]:
-        st.warning("SHA-256 của file mô hình không khớp metadata. File có thể đã bị thay đổi.")
 
     learned = categories_from_pipeline(pipeline)
     tab_pred, tab_model, tab_test = st.tabs(["Dự đoán", "Thông tin mô hình", "Kết quả thực nghiệm (test)"])
@@ -198,6 +286,8 @@ def main():
             hide_index=True,
         )
         st.write(f"**{len(columns)} đặc trưng đầu vào (không có duration):** " + ", ".join(columns))
+        if info.get("test_evaluated") is False:
+            st.info(TEST_EVALUATED_NOTE)
         with st.expander("Tham số mô hình"):
             st.json(info.get("params", {}))
         with st.expander("Mã băm (SHA-256)"):
@@ -215,6 +305,8 @@ def main():
             for col, key, label in zip(m, ["ap", "roc_auc", "accuracy", "precision", "recall", "f1"],
                                        ["AP", "ROC-AUC", "Accuracy", "Precision", "Recall", "F1"]):
                 col.metric(label, f"{float(r[key]):.4f}")
+            if info.get("test_evaluated") is False:
+                st.info(TEST_EVALUATED_NOTE)
             st.write("**Ma trận nhầm lẫn**")
             cm = pd.DataFrame(
                 [[int(r["TN"]), int(r["FP"])], [int(r["FN"]), int(r["TP"])]],
