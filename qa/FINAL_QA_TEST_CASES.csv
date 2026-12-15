@@ -1,0 +1,55 @@
+id,name,status,detail
+R01,Startup,PASS,"3 tabs, no exception"
+R02,19 widgets / no duration,PASS,OK
+R03,Pipeline input schema,PASS,OK
+R04,SCHEMA / raw data / UI category coverage (V3),PASS,OK
+R05,Raw dataframe / original values,PASS,All 19 raw values preserved
+R06,Default prediction,PASS,0.1298825707830915
+R07,20 real probabilities,PASS,OK
+R08,20 real samples through UI form,PASS,"20/20 form submissions; raw values, labels and displayed probability match"
+R09,Positive class index reversed,PASS,OK
+R10,Threshold immediately below => NO,PASS,OK
+R11,Threshold equal => YES,PASS,OK
+R12,Threshold immediately above => YES,PASS,OK
+R13,SHA mismatch blocks before load,PASS,Stopped with error; joblib.load calls=0; no prediction form
+R14,Wrong sklearn blocks before load,PASS,Stopped with error; joblib.load calls=0; no prediction form
+R15,Missing SHA blocks before load,PASS,Stopped with error; joblib.load calls=0; no prediction form
+R16,Missing model stops,PASS,Stopped with error; joblib.load calls=0; no prediction form
+R17,Missing metadata stops,PASS,Stopped with error; joblib.load calls=0; no prediction form
+R18,Missing results warns; prediction available,PASS,OK
+R19,Duration metadata rejected,PASS,OK
+R20,Metadata threshold mismatch retains locked threshold,PASS,OK
+R21,README Windows commands and pinned runtime,PASS,OK
+R22,test_evaluated explained in both tabs,PASS,OK
+R23,19 Vietnamese labels and help,PASS,OK
+R24,Vietnamese categories retain originals,PASS,OK
+R25,Streamlit pinned to 1.68.0,PASS,OK
+R26,Official artifacts / data hashes,PASS,All 50 protected artifacts equal official checkout baseline
+R27,Displayed six metrics / confusion matrix,PASS,OK
+R28,Recompute official held-out test (6179 rows),PASS,"{'ap': np.float64(0.4465621372060663), 'roc_auc': np.float64(0.5773177364848414), 'accuracy': 0.5479851108593623, 'precision': 0.4435418359057677, 'recall': 0.6893939393939394, 'f1': 0.5397923875432526, 'TN': 1748, 'FP': 2055, 'FN': 738, 'TP': 1638}"
+R29,Numeric bounds and extreme predictions,PASS,All 9 numeric fields at min/max; prediction succeeds
+R30,Browser responsive / interaction,PASS,"Fresh Chrome run: four widths, 19 controls, three tabs, no overflow/pageerror; exact twenty V3 samples also submitted"
+S01,S01_SCHEMA_vs_entire_original_data_and_encoder,PASS,"{'columns': 10, 'options': 53, 'coverage': [{'column': 'job', 'raw': ['admin.', 'blue-collar', 'entrepreneur', 'housemaid', 'management', 'retired', 'self-employed', 'services', 'student', 'technician', 'unemployed', 'unknown'], 'schema': ["
+S02,S02_exact_V2_20_UI_submissions_intercept_raw_pipeline_input,PASS,"{'submitted': 20, 'september_rows': [37984, 40648], 'max_abs_delta': 5.551115123125783e-17}"
+S03,S03_every_SCHEMA_categorical_option_through_UI,PASS,"{'submissions': 53, 'all_original_values_reachable': True}"
+S04,S04_official_artifacts_and_locked_threshold,PASS,"{'status': 'PASS', 'rows': 41188, 'split': {'train': 28831, 'validation': 6178, 'test': 6179}, 'input_features': 19, 'threshold': 0.12835330288319205, 'test_metrics': {'ap': 0.4465621372060663, 'roc_auc': 0.5773177364848414, 'accuracy': 0.5"
+H01,metadata JSON syntax error,PASS,
+H02,empty results CSV,PASS,
+H03,missing result column,PASS,
+H04,invalid positive label,PASS,
+H05,metadata is a list,PASS,
+H06,missing input columns,PASS,
+H07,duplicate input columns,PASS,
+H08,invalid metadata threshold,PASS,
+H09,nonfinite result metric,PASS,
+H10,model load failure after valid hash,PASS,
+I01,Official/app commits fetched and isolated release branch,PASS,Executed evidence retained by release QA
+I02,All fifty official artifacts unchanged,PASS,Executed evidence retained by release QA
+I03,Clean Python 3.12 install / pip check / imports,PASS,Executed evidence retained by release QA
+I04,Windows README commands executed in new venv,PASS,Executed evidence retained by release QA
+I05,Notebook syntax and original setup/data cells; no training,PASS,Executed evidence retained by release QA
+I06,Package allowlist / secret-path scan / CRC,PASS,Executed evidence retained by release QA
+I07,ZIP extracted and fresh install / actual UI prediction,PASS,Executed evidence retained by release QA
+I08,Locked ML facts / all 6179 predictions and official scores,PASS,Executed evidence retained by release QA
+I09,Package artifact hashes match protected baseline,PASS,Executed evidence retained by release QA
+I10,Python source syntax,PASS,Executed evidence retained by release QA

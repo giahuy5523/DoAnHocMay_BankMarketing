@@ -1,0 +1,296 @@
+{
+  "status": "PASS",
+  "viewports": [
+    {
+      "width": 1440,
+      "numeric": 9,
+      "categorical": 10,
+      "document_width": 1440,
+      "status": "PASS"
+    },
+    {
+      "width": 768,
+      "numeric": 9,
+      "categorical": 10,
+      "document_width": 768,
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "numeric": 9,
+      "categorical": 10,
+      "document_width": 390,
+      "status": "PASS"
+    },
+    {
+      "width": 360,
+      "numeric": 9,
+      "categorical": 10,
+      "document_width": 360,
+      "status": "PASS"
+    }
+  ],
+  "samples": [
+    {
+      "row_id": 35009,
+      "month": "may",
+      "monthDisplay": "Tháng 5 (may)",
+      "expectedProbability": "0.1106",
+      "expectedLabel": "NO",
+      "metrics": [
+        "NO",
+        "0.1106",
+        "0.128353"
+      ],
+      "status": "PASS"
+    },
+    {
+      "row_id": 35481,
+      "month": "may",
+      "monthDisplay": "Tháng 5 (may)",
+      "expectedProbability": "0.0739",
+      "expectedLabel": "NO",
+      "metrics": [
+        "NO",
+        "0.0739",
+        "0.128353"
+      ],
+      "status": "PASS"
+    },
+    {
+      "row_id": 35974,
+      "month": "may",
+      "monthDisplay": "Tháng 5 (may)",
+      "expectedProbability": "0.0789",
+      "expectedLabel": "NO",
+      "metrics": [
+        "NO",
+        "0.0789",
+        "0.128353"
+      ],
+      "status": "PASS"
+    },
+    {
+      "row_id": 36567,
+      "month": "jun",
+      "monthDisplay": "Tháng 6 (jun)",
+      "expectedProbability": "0.4220",
+      "expectedLabel": "YES",
+      "metrics": [
+        "YES",
+        "0.4220",
+        "0.128353"
+      ],
+      "status": "PASS"
+    },
+    {
+      "row_id": 37243,
+      "month": "aug",
+      "monthDisplay": "Tháng 8 (aug)",
+      "expectedProbability": "0.2297",
+      "expectedLabel": "YES",
+      "metrics": [
+        "YES",
+        "0.2297",
+        "0.128353"
+      ],
+      "status": "PASS"
+    },
+    {
+      "row_id": 37881,
+      "month": "aug",
+      "monthDisplay": "Tháng 8 (aug)",
+      "expectedProbability": "0.1601",
+      "expectedLabel": "YES",
+      "metrics": [
+        "YES",
+        "0.1601",
+        "0.128353"
+      ],
+      "status": "PASS"
+    },
+    {
+      "row_id": 38579,
+      "month": "oct",
+      "monthDisplay": "Tháng 10 (oct)",
+      "expectedProbability": "0.4439",
+      "expectedLabel": "YES",
+      "metrics": [
+        "YES",
+        "0.4439",
+        "0.128353"
+      ],
+      "status": "PASS"
+    },
+    {
+      "row_id": 39450,
+      "month": "apr",
+      "monthDisplay": "Tháng 4 (apr)",
+      "expectedProbability": "0.0494",
+      "expectedLabel": "NO",
+      "metrics": [
+        "NO",
+        "0.0494",
+        "0.128353"
+      ],
+      "status": "PASS"
+    },
+    {
+      "row_id": 40361,
+      "month": "aug",
+      "monthDisplay": "Tháng 8 (aug)",
+      "expectedProbability": "0.2837",
+      "expectedLabel": "YES",
+      "metrics": [
+        "YES",
+        "0.2837",
+        "0.128353"
+      ],
+      "status": "PASS"
+    },
+    {
+      "row_id": 41187,
+      "month": "nov",
+      "monthDisplay": "Tháng 11 (nov)",
+      "expectedProbability": "0.1614",
+      "expectedLabel": "YES",
+      "metrics": [
+        "YES",
+        "0.1614",
+        "0.128353"
+      ],
+      "status": "PASS"
+    },
+    {
+      "row_id": 35013,
+      "month": "may",
+      "monthDisplay": "Tháng 5 (may)",
+      "expectedProbability": "0.0999",
+      "expectedLabel": "NO",
+      "metrics": [
+        "NO",
+        "0.0999",
+        "0.128353"
+      ],
+      "status": "PASS"
+    },
+    {
+      "row_id": 36490,
+      "month": "jun",
+      "monthDisplay": "Tháng 6 (jun)",
+      "expectedProbability": "0.3804",
+      "expectedLabel": "YES",
+      "metrics": [
+        "YES",
+        "0.3804",
+        "0.128353"
+      ],
+      "status": "PASS"
+    },
+    {
+      "row_id": 37204,
+      "month": "aug",
+      "monthDisplay": "Tháng 8 (aug)",
+      "expectedProbability": "0.1518",
+      "expectedLabel": "YES",
+      "metrics": [
+        "YES",
+        "0.1518",
+        "0.128353"
+      ],
+      "status": "PASS"
+    },
+    {
+      "row_id": 37984,
+      "month": "sep",
+      "monthDisplay": "Tháng 9 (sep)",
+      "expectedProbability": "0.2929",
+      "expectedLabel": "YES",
+      "metrics": [
+        "YES",
+        "0.2929",
+        "0.128353"
+      ],
+      "status": "PASS"
+    },
+    {
+      "row_id": 38641,
+      "month": "nov",
+      "monthDisplay": "Tháng 11 (nov)",
+      "expectedProbability": "0.0786",
+      "expectedLabel": "NO",
+      "metrics": [
+        "NO",
+        "0.0786",
+        "0.128353"
+      ],
+      "status": "PASS"
+    },
+    {
+      "row_id": 39153,
+      "month": "mar",
+      "monthDisplay": "Tháng 3 (mar)",
+      "expectedProbability": "0.3891",
+      "expectedLabel": "YES",
+      "metrics": [
+        "YES",
+        "0.3891",
+        "0.128353"
+      ],
+      "status": "PASS"
+    },
+    {
+      "row_id": 39638,
+      "month": "may",
+      "monthDisplay": "Tháng 5 (may)",
+      "expectedProbability": "0.0348",
+      "expectedLabel": "NO",
+      "metrics": [
+        "NO",
+        "0.0348",
+        "0.128353"
+      ],
+      "status": "PASS"
+    },
+    {
+      "row_id": 40138,
+      "month": "jul",
+      "monthDisplay": "Tháng 7 (jul)",
+      "expectedProbability": "0.2408",
+      "expectedLabel": "YES",
+      "metrics": [
+        "YES",
+        "0.2408",
+        "0.128353"
+      ],
+      "status": "PASS"
+    },
+    {
+      "row_id": 40648,
+      "month": "sep",
+      "monthDisplay": "Tháng 9 (sep)",
+      "expectedProbability": "0.1699",
+      "expectedLabel": "YES",
+      "metrics": [
+        "YES",
+        "0.1699",
+        "0.128353"
+      ],
+      "status": "PASS"
+    },
+    {
+      "row_id": 41186,
+      "month": "nov",
+      "monthDisplay": "Tháng 11 (nov)",
+      "expectedProbability": "0.1842",
+      "expectedLabel": "YES",
+      "metrics": [
+        "YES",
+        "0.1842",
+        "0.128353"
+      ],
+      "status": "PASS"
+    }
+  ],
+  "page_errors": []
+}
