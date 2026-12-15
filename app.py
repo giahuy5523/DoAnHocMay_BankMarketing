@@ -38,7 +38,7 @@ LABELS = {
     "housing": ("Có vay mua nhà", "Khách hàng có khoản vay mua nhà hay không."),
     "loan": ("Có vay cá nhân", "Khách hàng có khoản vay cá nhân hay không."),
     "contact": ("Hình thức liên lạc", "Loại điện thoại dùng để liên lạc."),
-    "month": ("Tháng liên hệ gần nhất", "Tháng của lần liên hệ gần nhất."),
+    "month": ("Tháng liên hệ gần nhất", "Tháng của lần liên hệ gần nhất. Dữ liệu gốc chỉ có từ tháng 3 đến tháng 12."),
     "day_of_week": ("Thứ liên hệ gần nhất", "Ngày trong tuần của lần liên hệ gần nhất."),
     "campaign": ("Số lần liên hệ trong chiến dịch này", "Tính cả lần liên hệ gần nhất."),
     "pdays": ("Số ngày từ lần liên hệ chiến dịch trước", "999 nghĩa là chưa từng được liên hệ trước đó."),
@@ -154,13 +154,16 @@ def categories_from_pipeline(pipeline):
 
 
 def get_spec(name, learned):
+    """Danh sách lựa chọn của biến phân loại lấy theo SCHEMA (đủ giá trị của dữ liệu gốc).
+
+    Không lọc theo các giá trị encoder đã học: tập train chia theo thời gian nên không có
+    tháng 9 (sep), nếu lọc thì form sẽ mất 'sep'. OneHotEncoder trong pipeline dùng
+    handle_unknown='ignore' nên vẫn nhận giá trị chưa học, giống khi đánh giá trên tập test.
+    Chỉ dùng giá trị encoder đã học khi SCHEMA không khai báo options cho cột đó.
+    """
     spec = dict(SCHEMA.get(name, {}))
-    if name in learned:
-        opts = learned[name]
-        ref = SCHEMA.get(name, {}).get("options", [])
-        if ref and set(opts) <= set(ref):
-            opts = [o for o in ref if o in opts]  # giữ thứ tự dễ đọc (vd: tháng)
-        spec.update({"type": "cat", "options": opts})
+    if not spec.get("options") and name in learned:
+        spec.update({"type": "cat", "options": learned[name]})
     return spec
 
 
