@@ -1,0 +1,47 @@
+{
+  "numeric_features": [
+    "age",
+    "campaign",
+    "pdays",
+    "previous",
+    "emp.var.rate",
+    "cons.price.idx",
+    "cons.conf.idx",
+    "euribor3m",
+    "nr.employed"
+  ],
+  "categorical_features": [
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "contact",
+    "month",
+    "day_of_week",
+    "poutcome"
+  ],
+  "numeric_imputation": "median",
+  "numeric_scaling": "StandardScaler for scaled variants; omitted for unscaled KNN",
+  "categorical_imputation": "constant='unknown'",
+  "categorical_encoding": "OneHotEncoder(handle_unknown='ignore')",
+  "target_mapping": {
+    "no": 0,
+    "yes": 1
+  },
+  "dropped_columns": [
+    "duration"
+  ],
+  "special_values": {
+    "pdays": "999 retained as a special code"
+  },
+  "split": {
+    "train": "first 70%",
+    "validation": "next 15%",
+    "test": "last 15%",
+    "shuffle": false
+  },
+  "cv": "TimeSeriesSplit(n_splits=5)",
+  "primary_metric": "average_precision"
+}

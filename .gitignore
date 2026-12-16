@@ -1,0 +1,18 @@
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.streamlit/secrets.toml
+.env
+.env.*
+# Generated QA evidence, build archives and local worktrees
+qa/evidence/
+*.log
+*.zip
+.worktrees/
+.qa-*/
+.dist/
+.playwright-cli/

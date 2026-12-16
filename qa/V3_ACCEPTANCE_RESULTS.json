@@ -1,0 +1,182 @@
+[
+  {
+    "id": "R01",
+    "name": "Startup",
+    "status": "PASS",
+    "detail": "3 tabs, no exception"
+  },
+  {
+    "id": "R02",
+    "name": "19 widgets / no duration",
+    "status": "PASS",
+    "detail": "OK"
+  },
+  {
+    "id": "R03",
+    "name": "Pipeline input schema",
+    "status": "PASS",
+    "detail": "OK"
+  },
+  {
+    "id": "R04",
+    "name": "SCHEMA / raw data / UI category coverage (V3)",
+    "status": "PASS",
+    "detail": "OK"
+  },
+  {
+    "id": "R05",
+    "name": "Raw dataframe / original values",
+    "status": "PASS",
+    "detail": "All 19 raw values preserved"
+  },
+  {
+    "id": "R06",
+    "name": "Default prediction",
+    "status": "PASS",
+    "detail": "0.1298825707830915"
+  },
+  {
+    "id": "R07",
+    "name": "20 real probabilities",
+    "status": "PASS",
+    "detail": "OK"
+  },
+  {
+    "id": "R08",
+    "name": "20 real samples through UI form",
+    "status": "PASS",
+    "detail": "20/20 form submissions; raw values, labels and displayed probability match"
+  },
+  {
+    "id": "R09",
+    "name": "Positive class index reversed",
+    "status": "PASS",
+    "detail": "OK"
+  },
+  {
+    "id": "R10",
+    "name": "Threshold immediately below => NO",
+    "status": "PASS",
+    "detail": "OK"
+  },
+  {
+    "id": "R11",
+    "name": "Threshold equal => YES",
+    "status": "PASS",
+    "detail": "OK"
+  },
+  {
+    "id": "R12",
+    "name": "Threshold immediately above => YES",
+    "status": "PASS",
+    "detail": "OK"
+  },
+  {
+    "id": "R13",
+    "name": "SHA mismatch blocks before load",
+    "status": "PASS",
+    "detail": "Stopped with error; joblib.load calls=0; no prediction form"
+  },
+  {
+    "id": "R14",
+    "name": "Wrong sklearn blocks before load",
+    "status": "PASS",
+    "detail": "Stopped with error; joblib.load calls=0; no prediction form"
+  },
+  {
+    "id": "R15",
+    "name": "Missing SHA blocks before load",
+    "status": "PASS",
+    "detail": "Stopped with error; joblib.load calls=0; no prediction form"
+  },
+  {
+    "id": "R16",
+    "name": "Missing model stops",
+    "status": "PASS",
+    "detail": "Stopped with error; joblib.load calls=0; no prediction form"
+  },
+  {
+    "id": "R17",
+    "name": "Missing metadata stops",
+    "status": "PASS",
+    "detail": "Stopped with error; joblib.load calls=0; no prediction form"
+  },
+  {
+    "id": "R18",
+    "name": "Missing results warns; prediction available",
+    "status": "PASS",
+    "detail": "OK"
+  },
+  {
+    "id": "R19",
+    "name": "Duration metadata rejected",
+    "status": "PASS",
+    "detail": "OK"
+  },
+  {
+    "id": "R20",
+    "name": "Metadata threshold mismatch retains locked threshold",
+    "status": "PASS",
+    "detail": "OK"
+  },
+  {
+    "id": "R21",
+    "name": "README Windows commands and pinned runtime",
+    "status": "PASS",
+    "detail": "OK"
+  },
+  {
+    "id": "R22",
+    "name": "test_evaluated explained in both tabs",
+    "status": "PASS",
+    "detail": "OK"
+  },
+  {
+    "id": "R23",
+    "name": "19 Vietnamese labels and help",
+    "status": "PASS",
+    "detail": "OK"
+  },
+  {
+    "id": "R24",
+    "name": "Vietnamese categories retain originals",
+    "status": "PASS",
+    "detail": "OK"
+  },
+  {
+    "id": "R25",
+    "name": "Streamlit pinned to 1.68.0",
+    "status": "PASS",
+    "detail": "OK"
+  },
+  {
+    "id": "R26",
+    "name": "Official artifacts / data hashes",
+    "status": "PASS",
+    "detail": "All 50 protected artifacts equal official checkout baseline"
+  },
+  {
+    "id": "R27",
+    "name": "Displayed six metrics / confusion matrix",
+    "status": "PASS",
+    "detail": "OK"
+  },
+  {
+    "id": "R28",
+    "name": "Recompute official held-out test (6179 rows)",
+    "status": "PASS",
+    "detail": "{'ap': np.float64(0.4465621372060663), 'roc_auc': np.float64(0.5773177364848414), 'accuracy': 0.5479851108593623, 'precision': 0.4435418359057677, 'recall': 0.6893939393939394, 'f1': 0.5397923875432526, 'TN': 1748, 'FP': 2055, 'FN': 738, 'TP': 1638}"
+  },
+  {
+    "id": "R29",
+    "name": "Numeric bounds and extreme predictions",
+    "status": "PASS",
+    "detail": "All 9 numeric fields at min/max; prediction succeeds"
+  },
+  {
+    "id": "R30",
+    "name": "Browser responsive / interaction",
+    "status": "PASS",
+    "detail": "Fresh Chrome run: four widths, 19 controls, three tabs, no overflow/pageerror; exact twenty V3 samples also submitted"
+  }
+]
